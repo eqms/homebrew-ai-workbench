@@ -13,21 +13,21 @@ class AiWorkbench < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/eqms/ai-workbench/releases/download/v1.17.0/ai-workbench-aarch64-apple-darwin.tar.gz"
-      sha256 "bfe30c9c24ad051a3828bf539ed8ab5592f7d42acf898f018fffbe7e97df5dea"
+      url "https://github.com/eqms/ai-workbench/releases/download/v1.18.0/ai-workbench-aarch64-apple-darwin.tar.gz"
+      sha256 "5469109d99d55f6e4bf0790b2691edf482011f84aaaeb55b2c83d021816823fe"
     else
-      url "https://github.com/eqms/ai-workbench/releases/download/v1.17.0/ai-workbench-x86_64-apple-darwin.tar.gz"
-      sha256 "1b3fd9b4a70393b17565bb68f3df57158667b8916db8853b8ec61d99c7f4153f"
+      url "https://github.com/eqms/ai-workbench/releases/download/v1.18.0/ai-workbench-x86_64-apple-darwin.tar.gz"
+      sha256 "b2b37093cae0bcd67aa52cb688b99579e624dc9ce384e864fc995e024f880e47"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/eqms/ai-workbench/releases/download/v1.17.0/ai-workbench-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3634fbff6f9bf61420ec8c8d53cd162b8644d6fa6103bb4d0bfde3dc1e50aafa"
+      url "https://github.com/eqms/ai-workbench/releases/download/v1.18.0/ai-workbench-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d7e97aacd6b6c27152ea575dd1ba95e347a27adb34072abf2671601ecd20738b"
     else
-      url "https://github.com/eqms/ai-workbench/releases/download/v1.17.0/ai-workbench-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d9a9a02d5b936281bf29aa37068828c5e8a4ad299e516a4ad7dcb743dcdcb0d0"
+      url "https://github.com/eqms/ai-workbench/releases/download/v1.18.0/ai-workbench-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8025664dd21ede2f2812b03e203b00b3ae2535b3e84e1c286cf561fb44a1bd6b"
     end
   end
 
